@@ -1,0 +1,6 @@
+DateTime,Global_active_power,Global_reactive_power,Voltage,Global_intensity,Sub_metering_1,Sub_metering_2,Sub_metering_3
+01-Jan-2007 00:00:00,2.58,0.136,241.97,10.6,0,0,0
+01-Jan-2007 00:01:00,2.552,0.1,241.75,10.4,0,0,0
+01-Jan-2007 00:02:00,2.55,0.1,241.64,10.4,0,0,0
+01-Jan-2007 00:03:00,2.55,0.1,241.71,10.4,0,0,0
+01-Jan-2007 00:04:00,2.554,0.1,241.98,10.4,0,0,0
